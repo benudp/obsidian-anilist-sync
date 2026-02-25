@@ -1,0 +1,10 @@
+{
+	"id": "obsidian-anilist-sync",
+	"name": "Anilist Sync",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Template to develop new plugin. Custom made.",
+	"author": "Kanha Padhan",
+	"authorUrl": "https://github.com/yourname",
+	"isDesktopOnly": false
+}
